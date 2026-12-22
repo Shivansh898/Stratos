@@ -8,6 +8,9 @@ This project involves designing and building a medium-sized glider using lightwe
 
 I wanted to keep the design relatively simple while making sure the glider had the important features of a real aircraft. It includes a main body, two wings and a tail section. I focused on keeping the wings symmetrical and making sure the overall structure was stable.
 
+<img width="1024" height="1024" alt="lucid-origin_HI_GENERATE_6_IMAGES_OF_A_HAND_MADE_FOAM_GLIDER_MEDIUM_SIZED-0" src="https://github.com/user-attachments/assets/f5e54c6c-6211-4b4e-9fb0-4ee1d8197001" />
+
+
 ## Materials Used
 
 - Lightweight foam sheets
